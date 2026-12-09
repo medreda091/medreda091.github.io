@@ -4,16 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Portfolio de Reda Ait Smouguen — licence informatique, Master 1 Informatique en cours à Lyon 1, objectif CDI en support applicatif, BI Power BI, développement applicatif junior et exploitation. Projets publics sur GitHub." />
+    <meta name="description" content="Portfolio de Reda Ait Smouguen — licence informatique et Master 1 en cours. Deux présentations distinctes : CDI informatique ou alternance informatique, avec projets publics sur GitHub." />
     <link rel="canonical" href="https://medreda091.github.io/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Reda Ait Smouguen — Support applicatif · BI · Développement" />
-    <meta property="og:description" content="Licence informatique, Master 1 en cours, objectif CDI. Projets Power BI, SQL, développement et DevOps publics sur GitHub : @medreda091." />
+    <meta property="og:title" content="Reda Ait Smouguen — CDI ou alternance informatique" />
+    <meta property="og:description" content="Licence informatique, Master 1 en cours. Profil CDI ou profil alternance, projets Power BI, SQL, développement et DevOps publics sur GitHub : @medreda091." />
     <meta property="og:url" content="https://medreda091.github.io/" />
     <meta name="twitter:card" content="summary" />
     <script>document.documentElement.classList.add("js");</script>
     <link rel="icon" href="data:," />
-    <title>Reda Ait Smouguen — Support applicatif · BI Power BI · Développement</title>
+    <title>Reda Ait Smouguen — CDI ou alternance informatique</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
@@ -129,11 +129,18 @@
       .hero-grid>div:first-child>*:nth-child(4){animation-delay:.21s}
       .hero-grid>div:first-child>*:nth-child(5){animation-delay:.28s}
       .hero-grid>div:first-child>*:nth-child(6){animation-delay:.35s}
+      .hero-grid>div:first-child>*:nth-child(7){animation-delay:.42s}
       .hero-card{animation:rise .95s .3s cubic-bezier(.2,.7,.3,1) backwards;transition:transform .3s ease}
       @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
       .hero-photo img{animation:floaty 6s ease-in-out infinite}
       .hero-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:52px;align-items:center;position:relative;perspective:1400px}
       @media (max-width:920px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+      .profile-switch{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+      .profile-switch .profile-label{font-weight:800;color:var(--ink-soft);font-size:.92rem}
+      .profile-switch a{text-decoration:none;font-weight:800;font-size:.92rem;color:var(--teal-deep);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;box-shadow:var(--shadow-sm)}
+      .profile-switch a:hover{border-color:var(--teal);color:var(--teal)}
+      .profile-switch a.on{background:var(--teal-deep);border-color:var(--teal-deep);color:#fff}
+      @media (prefers-color-scheme: dark){.profile-switch a{color:var(--teal-bright)}.profile-switch a.on{color:#fff}}
       .avail{display:inline-flex;align-items:center;gap:9px;background:var(--teal-tint);color:var(--teal-deep);border:1px solid color-mix(in srgb, var(--teal) 35%, transparent);padding:7px 14px;border-radius:999px;font-size:.86rem;font-weight:700}
       @media (prefers-color-scheme: dark){.avail{color:var(--teal-bright)}}
       .avail .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.5);animation:pulse 2s infinite}
@@ -375,6 +382,11 @@
       <div class="wrap">
         <div class="hero-grid">
           <div>
+            <div class="profile-switch" aria-label="Profil">
+              <span class="profile-label" data-i18n="profile_label">Choisir la présentation :</span>
+              <a id="profileCdi" href="?profil=cdi" data-i18n="profile_cdi">Profil CDI</a>
+              <a id="profileAlternance" href="?profil=alternance" data-i18n="profile_alt">Profil alternance</a>
+            </div>
             <span class="avail"><span class="dot"></span><span data-i18n="avail">Objectif CDI informatique — licence + M1 en cours</span></span>
             <h1>Reda<br /><span class="accent">Ait Smouguen</span></h1>
             <p class="role-line"><span data-i18n="role_prefix">Objectif :</span> <span class="typed" id="typed"></span><span class="caret"></span></p>
@@ -1002,7 +1014,7 @@
       /* ============ Dictionnaire FR / EN ============ */
       var I18N = {
         fr: {
-          nav_about: "À propos", nav_projects: "Projets", nav_skills: "Compétences", nav_path: "Parcours", nav_contact: "Contact",
+          profile_label: "Choisir la présentation :", profile_cdi: "Profil CDI", profile_alt: "Profil alternance", nav_about: "À propos", nav_projects: "Projets", nav_skills: "Compétences", nav_path: "Parcours", nav_contact: "Contact",
           avail: "Objectif CDI informatique — licence + M1 en cours",
           role_prefix: "Objectif :",
           lede: "Titulaire d'une licence informatique et en Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1, je vise un CDI en support applicatif, BI/reporting Power BI, développement applicatif junior ou exploitation. Mes projets sont publics, testés et directement lisibles sur GitHub.",
@@ -1058,7 +1070,7 @@
           case_study: "Étude de cas", pinned: "★ À la une", view_repo: "Voir le code sur GitHub ↗"
         },
         en: {
-          nav_about: "About", nav_projects: "Projects", nav_skills: "Skills", nav_path: "Background", nav_contact: "Contact",
+          profile_label: "Choose the presentation:", profile_cdi: "Permanent-role profile", profile_alt: "Apprenticeship profile", nav_about: "About", nav_projects: "Projects", nav_skills: "Skills", nav_path: "Background", nav_contact: "Contact",
           avail: "Targeting a permanent IT role — Bachelor's + Master's in progress",
           role_prefix: "Target:",
           lede: "Computer Science graduate now in the first year of a Master's programme at Université Claude Bernard Lyon 1, I am targeting a permanent IT role in application support, BI/reporting with Power BI, junior application development or operations. My projects are public, tested and ready to read on GitHub.",
@@ -1115,26 +1127,173 @@
         }
       };
 
-      var ROLES = {
-        fr: ["support applicatif", "BI / reporting Power BI", "développement applicatif junior", "exploitation / DevOps"],
-        en: ["application support", "BI / Power BI reporting", "junior application development", "operations / DevOps"]
-      };
-      var TERM_LINES = {
-        fr: [
-          ["$ whoami", "reda.ait-smouguen"],
-          ["$ cat profil.txt", "Licence informatique · M1 Lyon 1 · Objectif CDI"],
-          ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
-          ["$ ./objectif.sh", "CDI · support · BI · développement · France entière ✓"]
-        ],
-        en: [
-          ["$ whoami", "reda.ait-smouguen"],
-          ["$ cat profile.txt", "CS degree · Master's at Lyon 1 · Permanent role target"],
-          ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
-          ["$ ./target.sh", "Permanent role · support · BI · development · France ✓"]
-        ]
+      var PROFILE = (function () {
+        var value = new URLSearchParams(window.location.search).get("profil");
+        return value === "cdi" || value === "alternance" ? value : "neutral";
+      })();
+
+      /* Textes propres à chaque piste. Le dictionnaire I18N ci-dessus est le mode CDI. */
+      var PROFILE_TEXT = {
+        fr: {
+          neutral: {
+            avail: "Deux pistes ouvertes : CDI ou alternance informatique",
+            role_prefix: "Je vise",
+            lede: "Titulaire d'une licence informatique et en Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1, je présente deux pistes distinctes selon votre offre : un CDI informatique, ou une alternance avec inscription à l'école à finaliser après l'accord de l'entreprise. Choisissez la présentation adaptée ci-dessus.",
+            meta_rhythm: "Licence informatique · M1 en formation classique",
+            about_h: "Deux pistes, un même socle technique",
+            about_p1: "Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Je distingue clairement la candidature CDI, appuyée sur ma licence et mon M1 en cours, de la candidature alternance, pour laquelle l'école sera finalisée avec l'entreprise.",
+            f_rhythm_v: "CDI ou alternance informatique",
+            projects_h: "Projets récents : du besoin métier au code testé",
+            skills_h: "Le socle technique, preuves à l'appui",
+            ed1_p: "Master 1 en formation classique actuellement. Pour la piste alternance, l'inscription dans l'école adaptée sera finalisée après l'accord de l'entreprise.",
+            gh_h: "GitHub d'abord : mon code est public.",
+            contact_h: "Une opportunité CDI ou alternance ? Parlons-en.",
+            contact_p: "Précisez la piste visée : je réponds vite et je peux vous montrer mes projets GitHub en 15 minutes.",
+            fm_subject_ph: "Opportunité informatique — CDI ou alternance — …"
+          },
+          alternance: {
+            avail: "Recherche d'alternance informatique — école à finaliser avec l'entreprise",
+            role_prefix: "Alternance visée :",
+            lede: "En Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1, après une licence informatique, je recherche une alternance en informatique. Je ne suis pas encore inscrit dans une école d'alternance : l'inscription sera finalisée après l'accord de l'entreprise, et je suis ouvert à son école partenaire ou à changer d'école si nécessaire. Le rythme sera défini avec l'école et l'entreprise.",
+            meta_rhythm: "M1 en cours · école à finaliser selon le contrat",
+            who_loc: "Développement · Data/BI · Support · DevOps",
+            about_h: "Alternance informatique, école à construire avec l'entreprise",
+            about_p1: "Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Je recherche une <strong>alternance en informatique</strong>. Je ne suis ni déjà en alternance ni déjà inscrit dans une école d'alternance : cette inscription sera finalisée après l'accord de l'entreprise, avec son école partenaire si elle en a une.",
+            about_p3: "Mes trois projets Power BI récents totalisent <strong>27 commits et 48 tests verts</strong> : tickets et SLA, stocks, ventes. Tout est <strong>public sur GitHub</strong> avec code, données, requêtes, mesures DAX et README. Pour l'alternance, je suis prêt à finaliser l'école et le rythme avec l'entreprise retenue.",
+            f_status_v: "M1 en formation classique · recherche d'alternance",
+            f_fields_v: "Développement · Data/BI · Support · DevOps",
+            f_rhythm_k: "École / rythme",
+            f_rhythm_v: "À finaliser avec l'entreprise et l'école",
+            projects_h: "Projets récents : ce que je peux apporter en alternance",
+            projects_p: "Les projets les plus récents d'abord. Cliquez pour le détail, puis ouvrez directement le dépôt GitHub.",
+            skills_h: "Le profil que je propose en alternance",
+            ed1_p: "Master 1 en formation classique actuellement. Si un contrat d'alternance est signé, l'inscription dans l'école adaptée sera finalisée avec l'entreprise ; je suis ouvert à changer d'école si nécessaire.",
+            gh_h: "GitHub d'abord : mon code est public.",
+            gh_p: "Projets Power BI, développement, support et DevOps : code fonctionnel, tests verts, README documentés et historique de commits lisible. Commencez par les trois projets Power BI récents.",
+            contact_h: "Une alternance informatique à proposer ? Parlons-en.",
+            contact_p: "École partenaire ou inscription à finaliser ensemble : je réponds vite et je peux vous montrer mes projets GitHub en 15 minutes.",
+            fm_subject_ph: "Opportunité d'alternance informatique — …",
+            foot_role: "Alternance informatique · Développement · Data/BI"
+          }
+        },
+        en: {
+          neutral: {
+            avail: "Two open paths: permanent IT role or IT apprenticeship",
+            role_prefix: "Targeting",
+            lede: "Computer Science graduate now in the first year of a Master's programme at Université Claude Bernard Lyon 1, I present two distinct paths depending on your offer: a permanent IT role, or an apprenticeship with school enrolment to be finalised after the company's agreement. Choose the right presentation above.",
+            meta_rhythm: "Computer Science degree · Master's in progress",
+            about_h: "Two paths, one technical foundation",
+            about_p1: "I hold a <strong>Computer Science degree from Université Lumière Lyon 2</strong> and I am in the first year of a <strong>Master's in Computer Science at Université Claude Bernard Lyon 1</strong>. I clearly separate the permanent-role application, based on my degree and Master's in progress, from the apprenticeship application, for which the school will be finalised with the company.",
+            f_rhythm_v: "Permanent role or IT apprenticeship",
+            projects_h: "Recent projects: from business need to tested code",
+            skills_h: "Technical foundation, with public proof",
+            ed1_p: "First year of a Master's programme currently. For the apprenticeship path, enrolment in the right school will be finalised after the company's agreement.",
+            gh_h: "GitHub first: my code is public.",
+            contact_h: "A permanent role or apprenticeship to offer? Let's talk.",
+            contact_p: "Tell me which path you have in mind: I reply quickly and can walk you through my GitHub projects in 15 minutes.",
+            fm_subject_ph: "IT opportunity — permanent role or apprenticeship — …"
+          },
+          alternance: {
+            avail: "Seeking an IT apprenticeship — school to finalise with the company",
+            role_prefix: "Apprenticeship target:",
+            lede: "In the first year of a Master's in Computer Science at Université Claude Bernard Lyon 1, after a Computer Science degree, I am seeking an IT apprenticeship. I am not yet enrolled in an apprenticeship school: enrolment will be finalised after the company's agreement, and I am open to its partner school or to changing school if needed. The schedule will be defined with the school and the company.",
+            meta_rhythm: "Master's in progress · school to finalise with the contract",
+            who_loc: "Development · Data/BI · Support · DevOps",
+            about_h: "IT apprenticeship, school to build with the company",
+            about_p1: "I hold a <strong>Computer Science degree from Université Lumière Lyon 2</strong> and I am in the first year of a <strong>Master's in Computer Science at Université Claude Bernard Lyon 1</strong>. I am seeking an <strong>IT apprenticeship</strong>. I am neither already on an apprenticeship nor already enrolled in an apprenticeship school: enrolment will be finalised after the company's agreement, with its partner school if it has one.",
+            about_p3: "My three recent Power BI projects total <strong>27 commits and 48 passing tests</strong>: tickets and SLAs, inventory, sales. Everything is <strong>public on GitHub</strong> with code, data, queries, DAX measures and READMEs. For an apprenticeship, I am ready to finalise the school and schedule with the selected company.",
+            f_status_v: "Master's in progress · seeking an apprenticeship",
+            f_fields_v: "Development · Data/BI · Support · DevOps",
+            f_rhythm_k: "School / schedule",
+            f_rhythm_v: "To finalise with the company and school",
+            projects_h: "Recent projects: what I can bring to an apprenticeship",
+            projects_p: "Most recent projects first. Click for details, then open the GitHub repository directly.",
+            skills_h: "The profile I offer for an apprenticeship",
+            ed1_p: "First year of a Master's programme currently. If an apprenticeship contract is signed, enrolment in the right school will be finalised with the company; I am open to changing school if needed.",
+            gh_h: "GitHub first: my code is public.",
+            gh_p: "Power BI, development, support and DevOps projects: working code, passing tests, documented READMEs and a readable commit history. Start with the three recent Power BI projects.",
+            contact_h: "An IT apprenticeship to offer? Let's talk.",
+            contact_p: "Partner school or enrolment to finalise together: I reply quickly and can walk you through my GitHub projects in 15 minutes.",
+            fm_subject_ph: "IT apprenticeship opportunity — …",
+            foot_role: "IT apprenticeship · Development · Data/BI"
+          }
+        }
       };
 
-      function t(key) { return (I18N[LANG] && I18N[LANG][key]) || I18N.fr[key] || key; }
+      var ROLES = {
+        fr: {
+          neutral: ["un CDI informatique", "une alternance informatique", "support applicatif / BI", "développement / exploitation"],
+          cdi: ["support applicatif", "BI / reporting Power BI", "développement applicatif junior", "exploitation / DevOps"],
+          alternance: ["développement logiciel", "data / BI Power BI", "support applicatif", "DevOps / exploitation"]
+        },
+        en: {
+          neutral: ["a permanent IT role", "an IT apprenticeship", "application support / BI", "development / operations"],
+          cdi: ["application support", "BI / Power BI reporting", "junior application development", "operations / DevOps"],
+          alternance: ["software development", "data / Power BI", "application support", "DevOps / operations"]
+        }
+      };
+      var TERM_LINES = {
+        fr: {
+          neutral: [
+            ["$ whoami", "reda.ait-smouguen"],
+            ["$ cat profil.txt", "Licence informatique · M1 Lyon 1"],
+            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
+            ["$ ./pistes.sh", "CDI ou alternance · présentation au choix ✓"]
+          ],
+          cdi: [
+            ["$ whoami", "reda.ait-smouguen"],
+            ["$ cat profil.txt", "Licence informatique · M1 Lyon 1 · Objectif CDI"],
+            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
+            ["$ ./objectif.sh", "CDI · support · BI · développement · France entière ✓"]
+          ],
+          alternance: [
+            ["$ whoami", "reda.ait-smouguen"],
+            ["$ cat profil.txt", "Licence informatique · M1 Lyon 1 · Recherche alternance"],
+            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
+            ["$ ./ecole.sh", "Inscription à finaliser après accord entreprise ✓"]
+          ]
+        },
+        en: {
+          neutral: [
+            ["$ whoami", "reda.ait-smouguen"],
+            ["$ cat profile.txt", "CS degree · Master's at Lyon 1"],
+            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
+            ["$ ./paths.sh", "Permanent role or apprenticeship · choose above ✓"]
+          ],
+          cdi: [
+            ["$ whoami", "reda.ait-smouguen"],
+            ["$ cat profile.txt", "CS degree · Master's at Lyon 1 · Permanent role target"],
+            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
+            ["$ ./target.sh", "Permanent role · support · BI · development · France ✓"]
+          ],
+          alternance: [
+            ["$ whoami", "reda.ait-smouguen"],
+            ["$ cat profile.txt", "CS degree · Master's at Lyon 1 · Seeking apprenticeship"],
+            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
+            ["$ ./school.sh", "Enrolment to finalise after company agreement ✓"]
+          ]
+        }
+      };
+
+      function t(key) {
+        var profileText = PROFILE_TEXT[LANG] && PROFILE_TEXT[LANG][PROFILE];
+        if (profileText && profileText[key]) return profileText[key];
+        return (I18N[LANG] && I18N[LANG][key]) || I18N.fr[key] || key;
+      }
+      function applyProfileUI() {
+        document.body.setAttribute("data-profile", PROFILE);
+        var cdi = document.getElementById("profileCdi");
+        var alt = document.getElementById("profileAlternance");
+        if (cdi) { cdi.classList.toggle("on", PROFILE === "cdi"); cdi.setAttribute("aria-current", PROFILE === "cdi" ? "page" : "false"); }
+        if (alt) { alt.classList.toggle("on", PROFILE === "alternance"); alt.setAttribute("aria-current", PROFILE === "alternance" ? "page" : "false"); }
+        var titles = {
+          fr: { neutral: "Reda Ait Smouguen — CDI ou alternance informatique", cdi: "Reda Ait Smouguen — Profil CDI informatique", alternance: "Reda Ait Smouguen — Profil alternance informatique" },
+          en: { neutral: "Reda Ait Smouguen — Permanent role or IT apprenticeship", cdi: "Reda Ait Smouguen — Permanent IT role profile", alternance: "Reda Ait Smouguen — IT apprenticeship profile" }
+        };
+        document.title = titles[LANG][PROFILE];
+        var meta = document.querySelector('meta[name="description"]');
+        if (meta) meta.setAttribute("content", t("lede").replace(/<[^>]+>/g, ""));
+      }
 
       /* ============ Rendu des cartes projets ============ */
       var grid = document.getElementById("projGrid");
@@ -1245,6 +1404,7 @@
           var v = t(el.getAttribute("data-i18n-aria"));
           if (v) el.setAttribute("aria-label", v);
         });
+        applyProfileUI();
         document.getElementById("langFr").classList.toggle("on", lang === "fr");
         document.getElementById("langEn").classList.toggle("on", lang === "en");
         renderProjects();
@@ -1259,7 +1419,7 @@
       var typedTimer = null;
       function restartTyped() {
         if (typedTimer) { clearTimeout(typedTimer); typedTimer = null; }
-        var roles = ROLES[LANG];
+        var roles = ROLES[LANG][PROFILE];
         var ri = 0, ci = 0, deleting = false;
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (reduce) { typedEl.textContent = roles[0]; return; }
@@ -1281,7 +1441,7 @@
         var body = document.getElementById("termBody");
         if (termTimer) { clearTimeout(termTimer); termTimer = null; }
         body.innerHTML = "";
-        var lines = TERM_LINES[LANG];
+        var lines = TERM_LINES[LANG][PROFILE];
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (reduce) {
           body.innerHTML = lines.map(function (l) {
@@ -1558,9 +1718,7 @@
         window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
       });
 
-      renderProjects();
-      startTerminal();
-      restartTyped();
+      applyLang("fr");
     </script>
   </body>
 </html>
