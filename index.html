@@ -1154,154 +1154,35 @@
         }
       };
 
-      var PROFILE = (function () {
-        var value = new URLSearchParams(window.location.search).get("profil");
-        return value === "alternance" ? value : "neutral";
-      })();
-
-      /* Accueil neutre par défaut ; textes ciblés uniquement pour le lien alternance. */
-      var PROFILE_TEXT = {
-        fr: {
-          neutral: {
-            avail: "Licence informatique · Master 1 en formation classique",
-            role_prefix: "Domaines :",
-            lede: "Titulaire d'une licence informatique et en Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1, je construis des solutions en support applicatif, BI/reporting Power BI, développement et DevOps. Mes projets sont publics, testés et directement lisibles sur GitHub.",
-            meta_rhythm: "Licence informatique · M1 en formation classique",
-            about_h: "Licence en poche, M1 en cours, preuves publiques",
-            about_p1: "Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Mon parcours associe support applicatif, BI/reporting, développement et exploitation, avec des projets publics et testés.",
-            f_rhythm_k: "Preuves",
-            f_rhythm_v: "41 commits · 93 tests verts",
-            projects_h: "Projets récents : du besoin métier au code testé",
-            skills_h: "Le socle technique, preuves à l'appui",
-            ed1_p: "Master 1 en formation classique, après la licence informatique.",
-            gh_h: "GitHub d'abord : mon code est public.",
-            contact_h: "Parlons de vos besoins informatiques.",
-            contact_p: "Support applicatif, BI/reporting, développement ou DevOps : je réponds vite et je peux vous montrer mes projets GitHub en 15 minutes.",
-            fm_subject_ph: "Opportunité informatique — …"
-          },
-          alternance: {
-            avail: "Recherche d'alternance informatique — école à finaliser avec l'entreprise",
-            role_prefix: "Alternance visée :",
-            lede: "En Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1, après une licence informatique, je recherche une alternance en informatique. Je ne suis pas encore inscrit dans une école d'alternance : l'inscription sera finalisée après l'accord de l'entreprise, et je suis ouvert à son école partenaire ou à changer d'école si nécessaire. Le rythme sera défini avec l'école et l'entreprise.",
-            meta_rhythm: "M1 en cours · école à finaliser selon le contrat",
-            who_loc: "Développement · Data/BI · Support · DevOps",
-            about_h: "Alternance informatique, école à construire avec l'entreprise",
-            about_p1: "Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Je recherche une <strong>alternance en informatique</strong>. Je ne suis ni déjà en alternance ni déjà inscrit dans une école d'alternance : cette inscription sera finalisée après l'accord de l'entreprise, avec son école partenaire si elle en a une.",
-            about_p3: "Mes cinq projets récents totalisent <strong>41 commits et 93 tests verts</strong> : pilotage support, reverse proxy, tickets et SLA, stocks et ventes. Tout est <strong>public sur GitHub</strong> avec code, données, requêtes, mesures DAX et README. Pour l'alternance, je suis prêt à finaliser l'école et le rythme avec l'entreprise retenue.",
-            f_status_v: "M1 en formation classique · recherche d'alternance",
-            f_fields_v: "Développement · Data/BI · Support · DevOps",
-            f_rhythm_k: "École / rythme",
-            f_rhythm_v: "À finaliser avec l'entreprise et l'école",
-            projects_h: "Projets récents : ce que je peux apporter en alternance",
-            projects_p: "Les projets les plus récents d'abord. Cliquez pour le détail, puis ouvrez directement le dépôt GitHub.",
-            skills_h: "Le profil que je propose en alternance",
-            ed1_p: "Master 1 en formation classique actuellement. Si un contrat d'alternance est signé, l'inscription dans l'école adaptée sera finalisée avec l'entreprise ; je suis ouvert à changer d'école si nécessaire.",
-            gh_h: "GitHub d'abord : mon code est public.",
-            gh_p: "Projets Power BI, développement, support et DevOps : code fonctionnel, tests verts, README documentés et historique de commits lisible. Commencez par PilotageSupport360 et LaboProxy, puis les trois projets Power BI récents.",
-            contact_h: "Une alternance informatique à proposer ? Parlons-en.",
-            contact_p: "École partenaire ou inscription à finaliser ensemble : je réponds vite et je peux vous montrer mes projets GitHub en 15 minutes.",
-            fm_subject_ph: "Opportunité d'alternance informatique — …",
-            foot_role: "Alternance informatique · Développement · Data/BI"
-          }
-        },
-        en: {
-          neutral: {
-            avail: "Computer Science degree · Master's in progress",
-            role_prefix: "Fields:",
-            lede: "Computer Science graduate now in the first year of a Master's programme at Université Claude Bernard Lyon 1, I build solutions across application support, BI/reporting with Power BI, development and DevOps. My projects are public, tested and ready to read on GitHub.",
-            meta_rhythm: "Computer Science degree · Master's in progress",
-            about_h: "Degree completed, Master's in progress, public proof",
-            about_p1: "I hold a <strong>Computer Science degree from Université Lumière Lyon 2</strong> and I am in the first year of a <strong>Master's in Computer Science at Université Claude Bernard Lyon 1</strong>. My background combines application support, BI/reporting, development and operations, backed by public, tested projects.",
-            f_rhythm_k: "Proof",
-            f_rhythm_v: "41 commits · 93 passing tests",
-            projects_h: "Recent projects: from business need to tested code",
-            skills_h: "Technical foundation, with public proof",
-            ed1_p: "First year of a Master's programme, following the Computer Science degree.",
-            gh_h: "GitHub first: my code is public.",
-            contact_h: "Let's talk about your IT needs.",
-            contact_p: "Application support, BI/reporting, development or DevOps: I reply quickly and can walk you through my GitHub projects in 15 minutes.",
-            fm_subject_ph: "IT opportunity — …"
-          },
-          alternance: {
-            avail: "Seeking an IT apprenticeship — school to finalise with the company",
-            role_prefix: "Apprenticeship target:",
-            lede: "In the first year of a Master's in Computer Science at Université Claude Bernard Lyon 1, after a Computer Science degree, I am seeking an IT apprenticeship. I am not yet enrolled in an apprenticeship school: enrolment will be finalised after the company's agreement, and I am open to its partner school or to changing school if needed. The schedule will be defined with the school and the company.",
-            meta_rhythm: "Master's in progress · school to finalise with the contract",
-            who_loc: "Development · Data/BI · Support · DevOps",
-            about_h: "IT apprenticeship, school to build with the company",
-            about_p1: "I hold a <strong>Computer Science degree from Université Lumière Lyon 2</strong> and I am in the first year of a <strong>Master's in Computer Science at Université Claude Bernard Lyon 1</strong>. I am seeking an <strong>IT apprenticeship</strong>. I am neither already on an apprenticeship nor already enrolled in an apprenticeship school: enrolment will be finalised after the company's agreement, with its partner school if it has one.",
-            about_p3: "My five recent projects total <strong>41 commits and 93 passing tests</strong>: support management, reverse proxy, tickets and SLAs, inventory and sales. Everything is <strong>public on GitHub</strong> with code, data, queries, DAX measures and READMEs. For an apprenticeship, I am ready to finalise the school and schedule with the selected company.",
-            f_status_v: "Master's in progress · seeking an apprenticeship",
-            f_fields_v: "Development · Data/BI · Support · DevOps",
-            f_rhythm_k: "School / schedule",
-            f_rhythm_v: "To finalise with the company and school",
-            projects_h: "Recent projects: what I can bring to an apprenticeship",
-            projects_p: "Most recent projects first. Click for details, then open the GitHub repository directly.",
-            skills_h: "The profile I offer for an apprenticeship",
-            ed1_p: "First year of a Master's programme currently. If an apprenticeship contract is signed, enrolment in the right school will be finalised with the company; I am open to changing school if needed.",
-            gh_h: "GitHub first: my code is public.",
-            gh_p: "Power BI, development, support and DevOps projects: working code, passing tests, documented READMEs and a readable commit history. Start with PilotageSupport360 and LaboProxy, then the three recent Power BI projects.",
-            contact_h: "An IT apprenticeship to offer? Let's talk.",
-            contact_p: "Partner school or enrolment to finalise together: I reply quickly and can walk you through my GitHub projects in 15 minutes.",
-            fm_subject_ph: "IT apprenticeship opportunity — …",
-            foot_role: "IT apprenticeship · Development · Data/BI"
-          }
-        }
-      };
 
       var ROLES = {
-        fr: {
-          neutral: ["support applicatif", "BI / reporting Power BI", "développement applicatif", "exploitation / DevOps"],
-          alternance: ["développement logiciel", "data / BI Power BI", "support applicatif", "DevOps / exploitation"]
-        },
-        en: {
-          neutral: ["application support", "BI / Power BI reporting", "application development", "operations / DevOps"],
-          alternance: ["software development", "data / Power BI", "application support", "DevOps / operations"]
-        }
+        fr: ["support applicatif", "BI / reporting Power BI", "développement applicatif", "exploitation / DevOps"],
+        en: ["application support", "BI / Power BI reporting", "application development", "operations / DevOps"]
       };
       var TERM_LINES = {
-        fr: {
-          neutral: [
-            ["$ whoami", "reda.ait-smouguen"],
-            ["$ cat profil.txt", "Licence informatique · M1 Lyon 1"],
-            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
-            ["$ ./projets.sh", "Publics, testés et documentés sur GitHub ✓"]
-          ],
-          alternance: [
-            ["$ whoami", "reda.ait-smouguen"],
-            ["$ cat profil.txt", "Licence informatique · M1 Lyon 1 · Recherche alternance"],
-            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
-            ["$ ./ecole.sh", "Inscription à finaliser après accord entreprise ✓"]
-          ]
-        },
-        en: {
-          neutral: [
-            ["$ whoami", "reda.ait-smouguen"],
-            ["$ cat profile.txt", "CS degree · Master's at Lyon 1"],
-            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
-            ["$ ./projects.sh", "Public, tested and documented on GitHub ✓"]
-          ],
-          alternance: [
-            ["$ whoami", "reda.ait-smouguen"],
-            ["$ cat profile.txt", "CS degree · Master's at Lyon 1 · Seeking apprenticeship"],
-            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
-            ["$ ./school.sh", "Enrolment to finalise after company agreement ✓"]
-          ]
-        }
+        fr: [
+          ["$ whoami", "reda.ait-smouguen"],
+          ["$ cat profil.txt", "Licence informatique · M1 Lyon 1"],
+          ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
+          ["$ ./projets.sh", "Publics, testés et documentés sur GitHub ✓"]
+        ],
+        en: [
+          ["$ whoami", "reda.ait-smouguen"],
+          ["$ cat profile.txt", "CS degree · Master's at Lyon 1"],
+          ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
+          ["$ ./projects.sh", "Public, tested and documented on GitHub ✓"]
+        ]
       };
 
       function t(key) {
-        var profileText = PROFILE_TEXT[LANG] && PROFILE_TEXT[LANG][PROFILE];
-        if (profileText && profileText[key]) return profileText[key];
         return (I18N[LANG] && I18N[LANG][key]) || I18N.fr[key] || key;
       }
-      function applyProfileUI() {
-        document.body.setAttribute("data-profile", PROFILE);
+      function applyPageMeta() {
         var titles = {
-          fr: { neutral: "Reda Ait Smouguen — Support applicatif, BI, développement et DevOps", alternance: "Reda Ait Smouguen — Alternance informatique" },
-          en: { neutral: "Reda Ait Smouguen — Application support, BI, development and DevOps", alternance: "Reda Ait Smouguen — IT apprenticeship" }
+          fr: "Reda Ait Smouguen — Support applicatif, BI, développement et DevOps",
+          en: "Reda Ait Smouguen — Application support, BI, development and DevOps"
         };
-        document.title = titles[LANG][PROFILE];
+        document.title = titles[LANG];
         var meta = document.querySelector('meta[name="description"]');
         if (meta) meta.setAttribute("content", t("lede").replace(/<[^>]+>/g, ""));
       }
@@ -1415,7 +1296,7 @@
           var v = t(el.getAttribute("data-i18n-aria"));
           if (v) el.setAttribute("aria-label", v);
         });
-        applyProfileUI();
+        applyPageMeta();
         document.getElementById("langFr").classList.toggle("on", lang === "fr");
         document.getElementById("langEn").classList.toggle("on", lang === "en");
         renderProjects();
@@ -1430,7 +1311,7 @@
       var typedTimer = null;
       function restartTyped() {
         if (typedTimer) { clearTimeout(typedTimer); typedTimer = null; }
-        var roles = ROLES[LANG][PROFILE];
+        var roles = ROLES[LANG];
         var ri = 0, ci = 0, deleting = false;
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (reduce) { typedEl.textContent = roles[0]; return; }
@@ -1452,7 +1333,7 @@
         var body = document.getElementById("termBody");
         if (termTimer) { clearTimeout(termTimer); termTimer = null; }
         body.innerHTML = "";
-        var lines = TERM_LINES[LANG][PROFILE];
+        var lines = TERM_LINES[LANG];
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (reduce) {
           body.innerHTML = lines.map(function (l) {
