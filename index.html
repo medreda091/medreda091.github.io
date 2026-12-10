@@ -409,8 +409,8 @@
         </div>
 
         <div class="counters">
-          <div class="counter"><b data-count="48">0</b><span data-i18n="c_repos">tests verts sur mes 3 projets Power BI récents</span></div>
-          <div class="counter"><b data-count="13">0</b><span data-i18n="c_projects">projets présentés ici</span></div>
+          <div class="counter"><b data-count="93">0</b><span data-i18n="c_repos">tests verts sur mes 5 projets récents</span></div>
+          <div class="counter"><b data-count="15">0</b><span data-i18n="c_projects">projets présentés ici</span></div>
           <div class="counter"><b data-count="18">0</b><span data-i18n="c_intern">mesures DAX sur le suivi service client</span></div>
           <div class="counter"><b data-count="2">0</b><span data-i18n="c_degrees">stages en entreprise</span></div>
         </div>
@@ -434,12 +434,12 @@
           <div class="reveal">
             <p data-i18n="about_p1">Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Mon parcours associe support applicatif, BI/reporting, développement et exploitation, avec des projets publics et testés.</p>
             <p data-i18n="about_p2">Mon socle : <strong>SQL, Python, Java / Spring Boot, API REST et Power BI</strong>, avec une pratique réelle de Docker, de la CI/CD et de Linux. Je monte en compétences sur Power Apps, Power Automate et SharePoint, et j'approfondis Azure, Data Factory, Databricks et PySpark.</p>
-            <p data-i18n="about_p3">Mes trois projets Power BI récents totalisent <strong>27 commits et 48 tests verts</strong> : tickets et SLA, stocks, ventes. Tout est <strong>public sur GitHub</strong> avec code, données, requêtes, mesures DAX et README — jugez-moi sur ce que je construis.</p>
+            <p data-i18n="about_p3">Mes cinq projets récents totalisent <strong>41 commits et 93 tests verts</strong> : pilotage support, reverse proxy, tickets et SLA, stocks et ventes. Tout est <strong>public sur GitHub</strong> avec code, données, requêtes, mesures DAX et README — jugez-moi sur ce que je construis.</p>
           </div>
           <dl class="fact-card reveal">
             <div class="fact"><dt data-i18n="f_status_k">Statut</dt><dd data-i18n="f_status_v">Licence informatique · M1 en formation classique</dd></div>
             <div class="fact"><dt data-i18n="f_fields_k">Domaines</dt><dd data-i18n="f_fields_v">Support applicatif · BI · Développement</dd></div>
-            <div class="fact"><dt data-i18n="f_rhythm_k">Preuves</dt><dd data-i18n="f_rhythm_v">27 commits · 48 tests verts</dd></div>
+            <div class="fact"><dt data-i18n="f_rhythm_k">Preuves</dt><dd data-i18n="f_rhythm_v">41 commits · 93 tests verts</dd></div>
             <div class="fact"><dt data-i18n="f_mob_k">Mobilité</dt><dd data-i18n="f_mob_v">France entière</dd></div>
             <div class="fact"><dt data-i18n="f_lang_k">Langues</dt><dd data-i18n="f_lang_v">Français courant · Anglais professionnel</dd></div>
             <div class="fact"><dt data-i18n="f_int_k">Centres d'intérêt</dt><dd data-i18n="f_int_v">Voyage, football, tennis, ski, randonnée</dd></div>
@@ -583,18 +583,20 @@
         <div class="gh-card reveal">
           <div>
             <h2 data-i18n="gh_h">GitHub d'abord : mon code est public.</h2>
-            <p data-i18n="gh_p">Projets Power BI, support applicatif, développement et DevOps : code fonctionnel, tests verts, README documentés et historique de commits lisible. Commencez par les trois projets Power BI récents.</p>
-            <p class="gh-note" data-i18n="gh_note">// mis à jour le 9 décembre 2026</p>
+            <p data-i18n="gh_p">Projets Power BI, support applicatif, développement et DevOps : code fonctionnel, tests verts, README documentés et historique de commits lisible. Commencez par PilotageSupport360 et LaboProxy, puis les trois projets Power BI récents.</p>
+            <p class="gh-note" data-i18n="gh_note">// mis à jour le 10 décembre 2026</p>
           </div>
           <div>
             <div class="gh-stats">
-              <div><b>48</b><span data-i18n="gh_repos">tests verts Power BI récents</span></div>
-              <div><b>27</b><span data-i18n="gh_pinned">commits sur ces 3 projets</span></div>
+              <div><b>93</b><span data-i18n="gh_repos">tests verts sur 5 projets récents</span></div>
+              <div><b>41</b><span data-i18n="gh_pinned">commits sur ces 5 projets</span></div>
               <div><b>SQL · Power BI</b><span data-i18n="gh_langs">preuves les plus récentes</span></div>
             </div>
             <div style="margin-top:24px">
               <a class="btn btn-primary" href="https://github.com/medreda091" target="_blank" rel="noopener">Ouvrir mon GitHub · @medreda091 ↗</a>
               <div class="gh-links">
+                <a href="https://github.com/medreda091/PilotageSupport360" target="_blank" rel="noopener">PilotageSupport360 ↗</a>
+                <a href="https://github.com/medreda091/LaboProxy" target="_blank" rel="noopener">LaboProxy ↗</a>
                 <a href="https://github.com/medreda091/SuiviServiceClientPowerBI" target="_blank" rel="noopener">SuiviServiceClientPowerBI ↗</a>
                 <a href="https://github.com/medreda091/SuiviStocksPowerBI" target="_blank" rel="noopener">SuiviStocksPowerBI ↗</a>
                 <a href="https://github.com/medreda091/AnalyseVentesPowerBI" target="_blank" rel="noopener">AnalyseVentesPowerBI ↗</a>
@@ -693,6 +695,42 @@
 
       /* ============ Données projets (faits réels : CV + dépôts GitHub publics) ============ */
       var PROJECTS = [
+        {
+          id: "labo-proxy", cat: "devops", pinned: true,
+          title: "LaboProxy",
+          stack: ["Nginx", "Docker", "Python", "GitHub Actions"],
+          repo: "https://github.com/medreda091/LaboProxy",
+          fr: {
+            short: "Reverse proxy Nginx devant 3 backends Python : répartition round-robin vérifiée à 10/10/10 sur 30 requêtes, healthchecks et 21/21 tests verts.",
+            need: "Répartir proprement le trafic entre plusieurs instances, ne pas envoyer de requêtes vers un backend en panne et garder des journaux exploitables en cas d'incident.",
+            built: ["Reverse proxy Nginx devant 3 backends Python identiques, seul le proxy exposé sur le port 8080.","Répartition round-robin, healthchecks actifs et passifs, limite de débit par IP.","Journaux enrichis avec backend et délais, script de vérification et CI GitHub Actions qui démarre la stack : 8 commits, 21/21 tests verts."],
+            out: "Répartition mesurée à 10/10/10 sur 30 requêtes : une preuve DevOps concrète, du routage jusqu'au contrôle automatisé."
+          },
+          en: {
+            short: "Nginx reverse proxy in front of 3 Python backends: round-robin distribution verified at 10/10/10 across 30 requests, health checks and 21/21 passing tests.",
+            need: "Distribute traffic cleanly across several instances, avoid sending requests to a failed backend and keep logs that are useful during an incident.",
+            built: ["Nginx reverse proxy in front of 3 identical Python backends, with only the proxy exposed on port 8080.","Round-robin distribution, active and passive health checks, and per-IP rate limiting.","Enriched logs with backend and timing data, a verification script and GitHub Actions CI that starts the stack: 8 commits, 21/21 passing tests."],
+            out: "Distribution measured at 10/10/10 across 30 requests: concrete DevOps proof, from routing to automated verification."
+          }
+        },
+        {
+          id: "pilotage-support-360", cat: "fullstack", pinned: true,
+          title: "PilotageSupport360",
+          stack: ["FastAPI", "PostgreSQL", "SQLite", "Power BI", "Docker", "GitHub Actions"],
+          repo: "https://github.com/medreda091/PilotageSupport360",
+          fr: {
+            short: "Plateforme de pilotage du support applicatif : 1 800 tickets de démonstration, alertes SLA, score de risque explicable, modèle Power BI et 24/24 tests verts.",
+            need: "Donner à une équipe support une vision claire du backlog, des délais et des tickets à risque avant que les SLA ne soient dépassés.",
+            built: ["API FastAPI avec PostgreSQL/SQLite et dashboard web de suivi des tickets.","Alertes SLA et score de risque explicable ; données de démonstration : 127 tickets ouverts, 46 à risque et 90,4 % de SLA de résolution.","Modèle Power BI avec 16 mesures DAX, Docker et GitHub Actions : 6 commits, 24/24 tests verts."],
+            out: "Un projet support applicatif complet, du traitement des tickets aux indicateurs de pilotage, public et vérifiable sur GitHub."
+          },
+          en: {
+            short: "Application-support management platform: 1,800 demo tickets, SLA alerts, an explainable risk score, a Power BI model and 24/24 passing tests.",
+            need: "Give a support team a clear view of the backlog, lead times and at-risk tickets before SLAs are breached.",
+            built: ["FastAPI API with PostgreSQL/SQLite and a web dashboard for ticket tracking.","SLA alerts and an explainable risk score; demo data includes 127 open tickets, 46 at risk and 90.4% resolution SLA.","Power BI model with 16 DAX measures, Docker and GitHub Actions: 6 commits, 24/24 passing tests."],
+            out: "A complete application-support project, from ticket handling to management indicators, public and verifiable on GitHub."
+          }
+        },
         {
           id: "service-client-powerbi", cat: "data", pinned: true,
           title: "SuiviServiceClientPowerBI",
@@ -1004,27 +1042,27 @@
       var I18N = {
         fr: {
           nav_about: "À propos", nav_projects: "Projets", nav_skills: "Compétences", nav_path: "Parcours", nav_contact: "Contact",
-          avail: "Objectif CDI informatique — licence + M1 en cours",
-          role_prefix: "Objectif :",
-          lede: "Titulaire d'une licence informatique et en Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1, je vise un CDI en support applicatif, BI/reporting Power BI, développement applicatif junior ou exploitation. Mes projets sont publics, testés et directement lisibles sur GitHub.",
+          avail: "Licence informatique · Master 1 en formation classique",
+          role_prefix: "Domaines :",
+          lede: "Titulaire d'une licence informatique et en Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1, je construis des solutions en support applicatif, BI/reporting Power BI, développement et DevOps. Mes projets sont publics, testés et directement lisibles sur GitHub.",
           cta_projects: "Voir mes projets", cta_github: "Mon GitHub", cta_contact: "Me contacter",
           meta_loc: "Lyon · mobile France entière", meta_rhythm: "Licence informatique · M1 en formation classique", meta_licence: "Permis B",
           who_role: "Licence informatique · Master 1 en cours — Lyon 1", who_loc: "Support applicatif · BI · Développement",
-          c_repos: "tests verts sur mes 3 projets Power BI récents", c_projects: "projets présentés ici", c_intern: "mesures DAX sur le suivi service client", c_degrees: "stages en entreprise",
+          c_repos: "tests verts sur mes 5 projets récents", c_projects: "projets présentés ici", c_intern: "mesures DAX sur le suivi service client", c_degrees: "stages en entreprise",
           tag_about: "À propos", about_h: "Licence en poche, M1 en cours, preuves publiques",
-          about_p1: "Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Mon objectif : un <strong>CDI informatique</strong> en support applicatif, BI/reporting, développement applicatif junior ou exploitation.",
+          about_p1: "Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Mon parcours associe support applicatif, BI/reporting, développement et exploitation, avec des projets publics et testés.",
           about_p2: "Mon socle : <strong>SQL, Python, Java / Spring Boot, API REST et Power BI</strong>, avec une pratique réelle de Docker, de la CI/CD et de Linux. Je monte en compétences sur Power Apps, Power Automate et SharePoint, et j'approfondis Azure, Data Factory, Databricks et PySpark.",
-          about_p3: "Mes trois projets Power BI récents totalisent <strong>27 commits et 48 tests verts</strong> : tickets et SLA, stocks, ventes. Tout est <strong>public sur GitHub</strong> avec code, données, requêtes, mesures DAX et README — jugez-moi sur ce que je construis.",
+          about_p3: "Mes cinq projets récents totalisent <strong>41 commits et 93 tests verts</strong> : pilotage support, reverse proxy, tickets et SLA, stocks et ventes. Tout est <strong>public sur GitHub</strong> avec code, données, requêtes, mesures DAX et README — jugez-moi sur ce que je construis.",
           f_status_k: "Statut", f_status_v: "Licence informatique · M1 en formation classique",
           f_fields_k: "Domaines", f_fields_v: "Support applicatif · BI · Développement",
-          f_rhythm_k: "Objectif", f_rhythm_v: "CDI informatique",
+          f_rhythm_k: "Preuves", f_rhythm_v: "41 commits · 93 tests verts",
           f_mob_k: "Mobilité", f_mob_v: "France entière",
           f_lang_k: "Langues", f_lang_v: "Français courant · Anglais professionnel",
           f_int_k: "Centres d'intérêt", f_int_v: "Voyage, football, tennis, ski, randonnée",
           tag_projects: "Projets", projects_h: "Projets récents : du besoin métier au code testé",
           projects_p: "Les projets les plus récents d'abord. Cliquez pour le détail, puis ouvrez directement le dépôt GitHub.",
           flt_all: "Tous",
-          tag_skills: "Compétences", skills_h: "Le profil que je mets sur le marché",
+          tag_skills: "Compétences", skills_h: "Le socle technique, preuves à l'appui",
           skills_p: "Support, BI, développement et exploitation : uniquement des compétences pratiquées sur des projets publics ou en entreprise.",
           sk1_h: "Support & développement", sk1_p: "Diagnostiquer, corriger et faire évoluer des applications métier.",
           sk2_h: "Data & BI", sk2_p: "Modèles, indicateurs et tableaux de bord pour décider.", sk_model: "Modélisation des données",
@@ -1044,14 +1082,14 @@
           ed2_h: "Licence Informatique", ed2_p: "Projet de licence : NutriMoug, application web Python / Flask avec API REST et authentification.",
           ed3_h: "Bachelor Responsable de projets informatiques", ed3_p: "Conduite de projets informatiques, conception et méthodes.",
           gh_h: "GitHub d'abord : mon code est public.",
-          gh_p: "Projets Power BI, support applicatif, développement et DevOps : code fonctionnel, tests verts, README documentés et historique de commits lisible. Commencez par les trois projets Power BI récents.",
-          gh_note: "// mis à jour le 9 décembre 2026",
-          gh_repos: "tests verts Power BI récents", gh_pinned: "commits sur ces 3 projets", gh_langs: "preuves les plus récentes",
-          contact_h: "Un CDI informatique à proposer ? Parlons-en.",
-          contact_p: "Support applicatif, BI/reporting, développement junior ou exploitation : je réponds vite et je peux vous montrer mes projets GitHub en 15 minutes.",
+          gh_p: "Projets Power BI, support applicatif, développement et DevOps : code fonctionnel, tests verts, README documentés et historique de commits lisible. Commencez par PilotageSupport360 et LaboProxy, puis les trois projets Power BI récents.",
+          gh_note: "// mis à jour le 10 décembre 2026",
+          gh_repos: "tests verts sur 5 projets récents", gh_pinned: "commits sur ces 5 projets", gh_langs: "preuves les plus récentes",
+          contact_h: "Parlons de vos besoins informatiques.",
+          contact_p: "Support applicatif, BI/reporting, développement ou DevOps : je réponds vite et je peux vous montrer mes projets GitHub en 15 minutes.",
           copy: "Copier", copied: "Copié ✓",
           c_phone: "Téléphone",
-          fm_name: "Votre nom", fm_subject: "Objet", fm_subject_ph: "Opportunité CDI informatique — …", fm_body: "Message",
+          fm_name: "Votre nom", fm_subject: "Objet", fm_subject_ph: "Opportunité informatique — …", fm_body: "Message",
           fm_send: "Envoyer via votre messagerie",
           fm_note: "Le bouton ouvre votre application e-mail avec le message pré-rempli, adressé à aitsmouguenreda@gmail.com.",
           foot_role: "Support applicatif · BI · Développement", foot_top: "Retour en haut",
@@ -1060,27 +1098,27 @@
         },
         en: {
           nav_about: "About", nav_projects: "Projects", nav_skills: "Skills", nav_path: "Background", nav_contact: "Contact",
-          avail: "Targeting a permanent IT role — Bachelor's + Master's in progress",
-          role_prefix: "Target:",
-          lede: "Computer Science graduate now in the first year of a Master's programme at Université Claude Bernard Lyon 1, I am targeting a permanent IT role in application support, BI/reporting with Power BI, junior application development or operations. My projects are public, tested and ready to read on GitHub.",
+          avail: "Computer Science degree · Master's in progress",
+          role_prefix: "Fields:",
+          lede: "Computer Science graduate now in the first year of a Master's programme at Université Claude Bernard Lyon 1, I build solutions across application support, BI/reporting with Power BI, development and DevOps. My projects are public, tested and ready to read on GitHub.",
           cta_projects: "See my projects", cta_github: "My GitHub", cta_contact: "Get in touch",
           meta_loc: "Lyon · mobile across France", meta_rhythm: "Computer Science degree · Master's in progress", meta_licence: "Driving licence B",
           who_role: "Computer Science degree · Master's in progress — Lyon 1", who_loc: "Application support · BI · Development",
-          c_repos: "passing tests across my 3 recent Power BI projects", c_projects: "projects showcased here", c_intern: "DAX measures in the customer-service project", c_degrees: "company internships",
+          c_repos: "passing tests across my 5 recent projects", c_projects: "projects showcased here", c_intern: "DAX measures in the customer-service project", c_degrees: "company internships",
           tag_about: "About", about_h: "Degree completed, Master's in progress, public proof",
-          about_p1: "I hold a <strong>Computer Science degree from Université Lumière Lyon 2</strong> and I am in the first year of a <strong>Master's in Computer Science at Université Claude Bernard Lyon 1</strong>. My target is a <strong>permanent IT role</strong> in application support, BI/reporting, junior application development or operations.",
+          about_p1: "I hold a <strong>Computer Science degree from Université Lumière Lyon 2</strong> and I am in the first year of a <strong>Master's in Computer Science at Université Claude Bernard Lyon 1</strong>. My background combines application support, BI/reporting, development and operations, backed by public, tested projects.",
           about_p2: "My foundation: <strong>SQL, Python, Java / Spring Boot, REST APIs and Power BI</strong>, with hands-on practice of Docker, CI/CD and Linux. I am building skills in Power Apps, Power Automate and SharePoint, and deepening Azure, Data Factory, Databricks and PySpark.",
-          about_p3: "My three recent Power BI projects total <strong>27 commits and 48 passing tests</strong>: tickets and SLAs, inventory, sales. Everything is <strong>public on GitHub</strong> with code, data, queries, DAX measures and READMEs — judge me on what I build.",
+          about_p3: "My five recent projects total <strong>41 commits and 93 passing tests</strong>: support management, reverse proxy, tickets and SLAs, inventory and sales. Everything is <strong>public on GitHub</strong> with code, data, queries, DAX measures and READMEs — judge me on what I build.",
           f_status_k: "Status", f_status_v: "Computer Science degree · Master's in progress",
           f_fields_k: "Fields", f_fields_v: "Application support · BI · Development",
-          f_rhythm_k: "Target", f_rhythm_v: "Permanent IT role",
+          f_rhythm_k: "Proof", f_rhythm_v: "41 commits · 93 passing tests",
           f_mob_k: "Mobility", f_mob_v: "Anywhere in France",
           f_lang_k: "Languages", f_lang_v: "French fluent · Professional English",
           f_int_k: "Interests", f_int_v: "Travel, football, tennis, skiing, hiking",
           tag_projects: "Projects", projects_h: "Recent projects: from business need to tested code",
           projects_p: "Most recent projects first. Click for details, then open the GitHub repository directly.",
           flt_all: "All",
-          tag_skills: "Skills", skills_h: "The profile I bring to the market",
+          tag_skills: "Skills", skills_h: "Technical foundation, with public proof",
           skills_p: "Support, BI, development and operations: only skills practised in public projects or at work.",
           sk1_h: "Support & development", sk1_p: "Diagnose, fix and evolve business applications.",
           sk2_h: "Data & BI", sk2_p: "Models, indicators and dashboards for decision-making.", sk_model: "Data modelling",
@@ -1100,14 +1138,14 @@
           ed2_h: "Bachelor's degree in Computer Science", ed2_p: "Degree project: NutriMoug, a Python / Flask web application with a REST API and authentication.",
           ed3_h: "Bachelor's in IT Project Management", ed3_p: "IT project delivery, design and methods.",
           gh_h: "GitHub first: my code is public.",
-          gh_p: "Power BI, application support, development and DevOps projects: working code, passing tests, documented READMEs and a readable commit history. Start with the three recent Power BI projects.",
-          gh_note: "// updated on 9 December 2026",
-          gh_repos: "passing tests in recent Power BI work", gh_pinned: "commits across those 3 projects", gh_langs: "most recent proof",
-          contact_h: "A permanent IT role to offer? Let's talk.",
-          contact_p: "Application support, BI/reporting, junior development or operations: I reply quickly and can walk you through my GitHub projects in 15 minutes.",
+          gh_p: "Power BI, application support, development and DevOps projects: working code, passing tests, documented READMEs and a readable commit history. Start with PilotageSupport360 and LaboProxy, then the three recent Power BI projects.",
+          gh_note: "// updated on 10 December 2026",
+          gh_repos: "passing tests across 5 recent projects", gh_pinned: "commits across those 5 projects", gh_langs: "most recent proof",
+          contact_h: "Let's talk about your IT needs.",
+          contact_p: "Application support, BI/reporting, development or DevOps: I reply quickly and can walk you through my GitHub projects in 15 minutes.",
           copy: "Copy", copied: "Copied ✓",
           c_phone: "Phone",
-          fm_name: "Your name", fm_subject: "Subject", fm_subject_ph: "Permanent IT opportunity — …", fm_body: "Message",
+          fm_name: "Your name", fm_subject: "Subject", fm_subject_ph: "IT opportunity — …", fm_body: "Message",
           fm_send: "Send via your email app",
           fm_note: "The button opens your email application with the message pre-filled, addressed to aitsmouguenreda@gmail.com.",
           foot_role: "Application support · BI · Development", foot_top: "Back to top",
@@ -1118,10 +1156,10 @@
 
       var PROFILE = (function () {
         var value = new URLSearchParams(window.location.search).get("profil");
-        return value === "cdi" || value === "alternance" ? value : "neutral";
+        return value === "alternance" ? value : "neutral";
       })();
 
-      /* Textes propres à chaque piste. Le dictionnaire I18N ci-dessus est le mode CDI. */
+      /* Accueil neutre par défaut ; textes ciblés uniquement pour le lien alternance. */
       var PROFILE_TEXT = {
         fr: {
           neutral: {
@@ -1132,7 +1170,7 @@
             about_h: "Licence en poche, M1 en cours, preuves publiques",
             about_p1: "Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Mon parcours associe support applicatif, BI/reporting, développement et exploitation, avec des projets publics et testés.",
             f_rhythm_k: "Preuves",
-            f_rhythm_v: "27 commits · 48 tests verts",
+            f_rhythm_v: "41 commits · 93 tests verts",
             projects_h: "Projets récents : du besoin métier au code testé",
             skills_h: "Le socle technique, preuves à l'appui",
             ed1_p: "Master 1 en formation classique, après la licence informatique.",
@@ -1149,7 +1187,7 @@
             who_loc: "Développement · Data/BI · Support · DevOps",
             about_h: "Alternance informatique, école à construire avec l'entreprise",
             about_p1: "Je suis titulaire d'une <strong>licence informatique de l'Université Lumière Lyon 2</strong> et en <strong>Master 1 Informatique en formation classique à l'Université Claude Bernard Lyon 1</strong>. Je recherche une <strong>alternance en informatique</strong>. Je ne suis ni déjà en alternance ni déjà inscrit dans une école d'alternance : cette inscription sera finalisée après l'accord de l'entreprise, avec son école partenaire si elle en a une.",
-            about_p3: "Mes trois projets Power BI récents totalisent <strong>27 commits et 48 tests verts</strong> : tickets et SLA, stocks, ventes. Tout est <strong>public sur GitHub</strong> avec code, données, requêtes, mesures DAX et README. Pour l'alternance, je suis prêt à finaliser l'école et le rythme avec l'entreprise retenue.",
+            about_p3: "Mes cinq projets récents totalisent <strong>41 commits et 93 tests verts</strong> : pilotage support, reverse proxy, tickets et SLA, stocks et ventes. Tout est <strong>public sur GitHub</strong> avec code, données, requêtes, mesures DAX et README. Pour l'alternance, je suis prêt à finaliser l'école et le rythme avec l'entreprise retenue.",
             f_status_v: "M1 en formation classique · recherche d'alternance",
             f_fields_v: "Développement · Data/BI · Support · DevOps",
             f_rhythm_k: "École / rythme",
@@ -1159,7 +1197,7 @@
             skills_h: "Le profil que je propose en alternance",
             ed1_p: "Master 1 en formation classique actuellement. Si un contrat d'alternance est signé, l'inscription dans l'école adaptée sera finalisée avec l'entreprise ; je suis ouvert à changer d'école si nécessaire.",
             gh_h: "GitHub d'abord : mon code est public.",
-            gh_p: "Projets Power BI, développement, support et DevOps : code fonctionnel, tests verts, README documentés et historique de commits lisible. Commencez par les trois projets Power BI récents.",
+            gh_p: "Projets Power BI, développement, support et DevOps : code fonctionnel, tests verts, README documentés et historique de commits lisible. Commencez par PilotageSupport360 et LaboProxy, puis les trois projets Power BI récents.",
             contact_h: "Une alternance informatique à proposer ? Parlons-en.",
             contact_p: "École partenaire ou inscription à finaliser ensemble : je réponds vite et je peux vous montrer mes projets GitHub en 15 minutes.",
             fm_subject_ph: "Opportunité d'alternance informatique — …",
@@ -1175,7 +1213,7 @@
             about_h: "Degree completed, Master's in progress, public proof",
             about_p1: "I hold a <strong>Computer Science degree from Université Lumière Lyon 2</strong> and I am in the first year of a <strong>Master's in Computer Science at Université Claude Bernard Lyon 1</strong>. My background combines application support, BI/reporting, development and operations, backed by public, tested projects.",
             f_rhythm_k: "Proof",
-            f_rhythm_v: "27 commits · 48 passing tests",
+            f_rhythm_v: "41 commits · 93 passing tests",
             projects_h: "Recent projects: from business need to tested code",
             skills_h: "Technical foundation, with public proof",
             ed1_p: "First year of a Master's programme, following the Computer Science degree.",
@@ -1192,7 +1230,7 @@
             who_loc: "Development · Data/BI · Support · DevOps",
             about_h: "IT apprenticeship, school to build with the company",
             about_p1: "I hold a <strong>Computer Science degree from Université Lumière Lyon 2</strong> and I am in the first year of a <strong>Master's in Computer Science at Université Claude Bernard Lyon 1</strong>. I am seeking an <strong>IT apprenticeship</strong>. I am neither already on an apprenticeship nor already enrolled in an apprenticeship school: enrolment will be finalised after the company's agreement, with its partner school if it has one.",
-            about_p3: "My three recent Power BI projects total <strong>27 commits and 48 passing tests</strong>: tickets and SLAs, inventory, sales. Everything is <strong>public on GitHub</strong> with code, data, queries, DAX measures and READMEs. For an apprenticeship, I am ready to finalise the school and schedule with the selected company.",
+            about_p3: "My five recent projects total <strong>41 commits and 93 passing tests</strong>: support management, reverse proxy, tickets and SLAs, inventory and sales. Everything is <strong>public on GitHub</strong> with code, data, queries, DAX measures and READMEs. For an apprenticeship, I am ready to finalise the school and schedule with the selected company.",
             f_status_v: "Master's in progress · seeking an apprenticeship",
             f_fields_v: "Development · Data/BI · Support · DevOps",
             f_rhythm_k: "School / schedule",
@@ -1202,7 +1240,7 @@
             skills_h: "The profile I offer for an apprenticeship",
             ed1_p: "First year of a Master's programme currently. If an apprenticeship contract is signed, enrolment in the right school will be finalised with the company; I am open to changing school if needed.",
             gh_h: "GitHub first: my code is public.",
-            gh_p: "Power BI, development, support and DevOps projects: working code, passing tests, documented READMEs and a readable commit history. Start with the three recent Power BI projects.",
+            gh_p: "Power BI, development, support and DevOps projects: working code, passing tests, documented READMEs and a readable commit history. Start with PilotageSupport360 and LaboProxy, then the three recent Power BI projects.",
             contact_h: "An IT apprenticeship to offer? Let's talk.",
             contact_p: "Partner school or enrolment to finalise together: I reply quickly and can walk you through my GitHub projects in 15 minutes.",
             fm_subject_ph: "IT apprenticeship opportunity — …",
@@ -1214,12 +1252,10 @@
       var ROLES = {
         fr: {
           neutral: ["support applicatif", "BI / reporting Power BI", "développement applicatif", "exploitation / DevOps"],
-          cdi: ["support applicatif", "BI / reporting Power BI", "développement applicatif junior", "exploitation / DevOps"],
           alternance: ["développement logiciel", "data / BI Power BI", "support applicatif", "DevOps / exploitation"]
         },
         en: {
           neutral: ["application support", "BI / Power BI reporting", "application development", "operations / DevOps"],
-          cdi: ["application support", "BI / Power BI reporting", "junior application development", "operations / DevOps"],
           alternance: ["software development", "data / Power BI", "application support", "DevOps / operations"]
         }
       };
@@ -1230,12 +1266,6 @@
             ["$ cat profil.txt", "Licence informatique · M1 Lyon 1"],
             ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
             ["$ ./projets.sh", "Publics, testés et documentés sur GitHub ✓"]
-          ],
-          cdi: [
-            ["$ whoami", "reda.ait-smouguen"],
-            ["$ cat profil.txt", "Licence informatique · M1 Lyon 1 · Objectif CDI"],
-            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
-            ["$ ./objectif.sh", "CDI · support · BI · développement · France entière ✓"]
           ],
           alternance: [
             ["$ whoami", "reda.ait-smouguen"],
@@ -1250,12 +1280,6 @@
             ["$ cat profile.txt", "CS degree · Master's at Lyon 1"],
             ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
             ["$ ./projects.sh", "Public, tested and documented on GitHub ✓"]
-          ],
-          cdi: [
-            ["$ whoami", "reda.ait-smouguen"],
-            ["$ cat profile.txt", "CS degree · Master's at Lyon 1 · Permanent role target"],
-            ["$ ls ./stack", "sql  power-bi  python  java  docker  kubernetes"],
-            ["$ ./target.sh", "Permanent role · support · BI · development · France ✓"]
           ],
           alternance: [
             ["$ whoami", "reda.ait-smouguen"],
@@ -1274,8 +1298,8 @@
       function applyProfileUI() {
         document.body.setAttribute("data-profile", PROFILE);
         var titles = {
-          fr: { neutral: "Reda Ait Smouguen — Support applicatif, BI, développement et DevOps", cdi: "Reda Ait Smouguen — CDI informatique", alternance: "Reda Ait Smouguen — Alternance informatique" },
-          en: { neutral: "Reda Ait Smouguen — Application support, BI, development and DevOps", cdi: "Reda Ait Smouguen — Permanent IT role", alternance: "Reda Ait Smouguen — IT apprenticeship" }
+          fr: { neutral: "Reda Ait Smouguen — Support applicatif, BI, développement et DevOps", alternance: "Reda Ait Smouguen — Alternance informatique" },
+          en: { neutral: "Reda Ait Smouguen — Application support, BI, development and DevOps", alternance: "Reda Ait Smouguen — IT apprenticeship" }
         };
         document.title = titles[LANG][PROFILE];
         var meta = document.querySelector('meta[name="description"]');
