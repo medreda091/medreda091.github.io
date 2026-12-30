@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reda Ait Smouguen — Data Analyst / Power BI · Mobilité interne Inditex</title>
+<meta name="description" content="En poste chez Zara depuis 2025, étudiant en Master 1 Informatique. Objectif : poste CDI Data Analyst / Power BI en mobilité interne Inditex.">
+<style>
+:root{--noir:#111;--blanc:#fff;--gris:#f4f4f2;--gris2:#e8e8e4;--texte:#1a1a1a;--doux:#5c5c58;--ligne:#d9d9d4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--texte);background:var(--blanc);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--ligne)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px}
+.marque{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;white-space:nowrap}
+nav{display:flex;gap:20px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--doux);padding:10px 0}
+nav a:hover{color:var(--noir)}
+@media(max-width:640px){nav a:not(:last-child){display:none}}
+.hero{padding:64px 0 54px;border-bottom:1px solid var(--ligne)}
+.surtitre{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--doux);margin-bottom:22px}
+h1{font-size:clamp(3.2rem,13vw,8.5rem);line-height:.92;letter-spacing:-.03em;font-weight:800;text-transform:uppercase}
+h1 .fin{display:block;font-weight:300}
+.accroche{margin-top:30px;font-size:clamp(1.35rem,4.6vw,2.1rem);line-height:1.25;font-weight:600;max-width:22ch}
+.sous{margin-top:18px;color:var(--doux);font-size:1.05rem;line-height:1.6;max-width:56ch}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:36px}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.5fr .8fr;align-items:end}}
+.portrait{width:min(300px,70vw);aspect-ratio:4/5;object-fit:cover;filter:grayscale(1);border:1px solid var(--ligne)}
+.legende{margin-top:10px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--doux)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 26px;border:1px solid var(--noir);text-decoration:none;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:background .2s,color .2s}
+.btn.plein{background:var(--noir);color:var(--blanc)}
+.btn:hover{background:var(--noir);color:var(--blanc)}
+.btn.plein:hover{background:#333}
+@media(max-width:640px){.cta{flex-direction:column}.btn{width:100%}}
+section{padding:72px 0;border-bottom:1px solid var(--ligne)}
+.num{font-size:.78rem;letter-spacing:.28em;color:var(--doux);text-transform:uppercase;margin-bottom:16px}
+h2{font-size:clamp(2rem,7vw,3.6rem);line-height:1.02;letter-spacing:-.02em;text-transform:uppercase;font-weight:800;margin-bottom:26px}
+h2 .fin{font-weight:300}
+.texte{font-size:1.08rem;line-height:1.75;color:#333;max-width:64ch}
+.texte+.texte{margin-top:16px}
+.texte strong{color:var(--noir)}
+.trois{display:grid;gap:1px;background:var(--ligne);border:1px solid var(--ligne);margin-top:40px}
+@media(min-width:760px){.trois{grid-template-columns:repeat(3,1fr)}}
+.cellule{background:var(--blanc);padding:28px 24px}
+.cellule .grand{font-size:2.4rem;font-weight:800;letter-spacing:-.02em}
+.cellule p{margin-top:8px;color:var(--doux);line-height:1.55;font-size:.95rem}
+.noir{background:var(--noir);color:var(--blanc);border-bottom:none}
+.noir .num{color:#9a9a94}
+.noir .texte{color:#d8d8d2}
+.noir .texte strong{color:#fff}
+.demo{margin-top:42px;border:1px solid #333;padding:26px 22px;background:#171717}
+.demo h3{font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.demo .note{color:#9a9a94;font-size:.88rem;line-height:1.55;margin-bottom:22px}
+.filtres{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.filtres::-webkit-scrollbar{display:none}
+.filtre{flex:0 0 auto;min-height:44px;padding:10px 18px;border:1px solid #555;background:transparent;color:#eee;font:inherit;font-size:.88rem;cursor:pointer;border-radius:999px}
+.filtre[aria-pressed="true"]{background:#fff;color:#111;border-color:#fff;font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#333;border:1px solid #333;margin-top:22px}
+@media(min-width:760px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{background:#171717;padding:22px 18px}
+.kpi .val{font-size:clamp(1.5rem,5vw,2.1rem);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.kpi .lab{margin-top:6px;color:#9a9a94;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;line-height:1.4}
+.jauge{margin-top:24px}
+.jauge .lab{display:flex;justify-content:space-between;color:#9a9a94;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.piste{height:6px;background:#333}
+.barre{height:100%;background:#fff;width:99.3%;transition:width .5s ease}
+.projets{display:grid;gap:1px;background:var(--ligne);border:1px solid var(--ligne);margin-top:10px}
+@media(min-width:860px){.projets{grid-template-columns:repeat(2,1fr)}}
+.projet{background:var(--blanc);padding:32px 26px;display:flex;flex-direction:column}
+.projet .cat{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:var(--doux);margin-bottom:14px}
+.projet h3{font-size:1.7rem;letter-spacing:-.01em;margin-bottom:14px}
+.projet p{color:#444;line-height:1.65}
+.chiffres{margin:22px 0;display:grid;gap:10px}
+.chiffres div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--gris2);padding-top:10px;font-size:.95rem}
+.chiffres b{white-space:nowrap}
+.chiffres span{color:var(--doux)}
+.projet a.lien{margin-top:auto;padding-top:18px;font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;text-underline-offset:5px}
+.apercu{margin-top:22px;border:1px solid var(--ligne)}
+.competences{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.tag{border:1px solid var(--noir);padding:11px 18px;font-size:.92rem;font-weight:600}
+.tag.doux{border-color:var(--ligne);color:var(--doux);font-weight:500}
+.parcours{display:grid;gap:0;margin-top:8px}
+.etape{display:grid;gap:6px;padding:26px 0;border-top:1px solid var(--ligne)}
+@media(min-width:760px){.etape{grid-template-columns:190px 1fr;gap:32px}}
+.etape .quand{font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--doux);padding-top:4px}
+.etape h3{font-size:1.3rem;margin-bottom:6px}
+.etape p{color:#444;line-height:1.65;max-width:60ch}
+.contact{text-align:left}
+.contact h2{font-size:clamp(2.6rem,10vw,5.5rem)}
+.coord{display:grid;gap:1px;background:var(--ligne);border:1px solid var(--ligne);margin:38px 0}
+@media(min-width:760px){.coord{grid-template-columns:repeat(2,1fr)}}
+.coord a{background:var(--blanc);padding:24px;text-decoration:none}
+.coord .lab{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:var(--doux);margin-bottom:8px}
+.coord .val{font-size:1.15rem;font-weight:700;word-break:break-all}
+footer{padding:34px 0 48px;color:var(--doux);font-size:.88rem;line-height:1.7}
+footer a{color:var(--noir)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.barre{transition:none}}
+:focus-visible{outline:2px solid var(--noir);outline-offset:3px}
+.noir :focus-visible{outline-color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <span class="marque">Reda Ait Smouguen</span>
+    <nav aria-label="Navigation">
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="surtitre">Mobilité interne · Inditex</p>
+      <h1>Reda <span class="fin">Ait Smouguen</span></h1>
+      <p class="accroche">Le stock, je le vois en rayon. Ensuite, je le modélise.</p>
+      <p class="sous">En poste chez Zara depuis 2025, étudiant en Master 1 Informatique à Lyon 1. Mon objectif : un poste <strong>CDI Data Analyst / Power BI</strong> en mobilité interne au sein d’Inditex. Mobile France entière.</p>
+      <div class="cta">
+        <a class="btn plein" href="CV-Reda-Ait-Smouguen-Data-Analyst-PowerBI.pdf" download>Télécharger mon CV</a>
+        <a class="btn" href="#demo">Voir la démo stock</a>
+        <a class="btn" href="#contact">Me contacter</a>
+      </div>
+    </div>
+    <figure>
+      <img class="portrait" src="photo.jpg" alt="Portrait de Reda Ait Smouguen" width="300" height="375">
+      <figcaption class="legende">Data Analyst / Power BI · Retail</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="num">01 — Du rayon à la donnée</p>
+    <h2>Je connais le terrain <span class="fin">avant les tableaux</span></h2>
+    <p class="texte">Depuis 2025, je travaille en magasin chez Zara comme employé polyvalent : réception et rangement de la marchandise, inventaires <strong>RFID</strong>, outil <strong>IPOD</strong>, réassort, process marchandises. Je vois chaque jour ce qu’une rupture, un stock faux ou un retard de livraison coûtent concrètement en rayon.</p>
+    <p class="texte">En parallèle, je me forme à l’informatique et à la data : <strong>Power BI, DAX, Power Query, Python et SQL</strong>. Mon angle est simple : transformer ce que je vis en magasin en indicateurs fiables pour piloter les stocks, les ventes et le service client.</p>
+    <div class="trois">
+      <div class="cellule"><div class="grand">2025</div><p>Entrée chez Zara, en poste depuis, au contact quotidien des stocks et des process magasin.</p></div>
+      <div class="cellule"><div class="grand">Master 1</div><p>Informatique à l’Université Claude Bernard Lyon 1, après une licence informatique.</p></div>
+      <div class="cellule"><div class="grand">CDI</div><p>Objectif clair : Data Analyst / Power BI en mobilité interne Inditex, mobile France entière.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="noir reveal" id="demo">
+  <div class="wrap">
+    <p class="num">02 — Démonstration</p>
+    <h2>Piloter les stocks, <span class="fin">en un clic</span></h2>
+    <p class="texte">Voici un aperçu interactif de mon projet <strong>SuiviStocksPowerBI</strong> : choisissez une catégorie ou un fournisseur, les indicateurs se recalculent comme dans un tableau de bord Power BI.</p>
+    <div class="demo">
+      <h3>Tableau de bord stock</h3>
+      <p class="note">Données de démonstration de mon projet SuiviStocksPowerBI (19 200 lignes de stock simulées pour l’exercice, 48 produits, 4 entrepôts). Aucune donnée interne Zara ou Inditex.</p>
+      <div class="filtres" id="filtres" role="group" aria-label="Filtrer par catégorie ou fournisseur"></div>
+      <div class="kpis">
+        <div class="kpi"><div class="val" id="k-service">99,30 %</div><div class="lab">Taux de service</div></div>
+        <div class="kpi"><div class="val" id="k-perdues">202 492 €</div><div class="lab">Ventes perdues</div></div>
+        <div class="kpi"><div class="val" id="k-ruptures">211</div><div class="lab">Semaines en rupture</div></div>
+        <div class="kpi"><div class="val" id="k-demande">178 996</div><div class="lab">Unités demandées</div></div>
+      </div>
+      <div class="jauge">
+        <div class="lab"><span>Demande servie</span><span id="jauge-val">99,30 %</span></div>
+        <div class="piste"><div class="barre" id="barre"></div></div>
+      </div>
+      <p class="note" id="lecture" style="margin:22px 0 0">Lecture : sur l’ensemble du périmètre, 202 492 € de ventes sont perdues, dont 78 % concentrées chez un seul fournisseur. C’est exactement le type de signal qu’un pilotage stock doit faire remonter tôt.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" id="projets">
+  <div class="wrap">
+    <p class="num">03 — Projets</p>
+    <h2>Des projets <span class="fin">retail et data</span></h2>
+    <div class="projets">
+      <article class="projet">
+        <p class="cat">Power BI · Stocks</p>
+        <h3>SuiviStocksPowerBI</h3>
+        <p>Modèle en étoile, mesures DAX et alertes de seuil pour suivre ruptures, taux de service et ventes perdues par catégorie, fournisseur et entrepôt. Données de démonstration générées pour le projet.</p>
+        <div class="chiffres">
+          <div><span>Lignes de stock</span><b>19 200</b></div>
+          <div><span>Taux de service</span><b>99,30 %</b></div>
+          <div><span>Ventes perdues</span><b>202 492 €</b></div>
+          <div><span>Part du premier fournisseur</span><b>78 %</b></div>
+        </div>
+        <img class="apercu" src="apercu-stocks.png" alt="Aperçu des indicateurs du projet SuiviStocksPowerBI, généré en Python à partir des données du projet" loading="lazy">
+        <a class="lien" href="https://github.com/medreda091/SuiviStocksPowerBI">Voir sur GitHub</a>
+      </article>
+      <article class="projet">
+        <p class="cat">Power BI · Ventes</p>
+        <h3>AnalyseVentesPowerBI</h3>
+        <p>Analyse des ventes, de la marge et des retours par canal : ce qui se vend, ce qui rapporte, et où les retours pèsent le plus. Données de démonstration du projet.</p>
+        <div class="chiffres">
+          <div><span>Chiffre d’affaires net</span><b>4 805 956 €</b></div>
+          <div><span>Marge</span><b>33,98 %</b></div>
+          <div><span>Retours en ligne</span><b>8,64 %</b></div>
+          <div><span>Retours en magasin</span><b>3,60 %</b></div>
+        </div>
+        <a class="lien" href="https://github.com/medreda091/AnalyseVentesPowerBI">Voir sur GitHub</a>
+      </article>
+      <article class="projet">
+        <p class="cat">Python · SQL · Power BI</p>
+        <h3>PilotageTransport</h3>
+        <p>Plateforme de pilotage d’un réseau de transport fictif : ingestion, base PostgreSQL, indicateurs de régularité, alertes et export prêt pour Power BI. Données simulées, étiquetées comme telles dans le projet.</p>
+        <div class="chiffres">
+          <div><span>Tests automatisés</span><b>103</b></div>
+          <div><span>Circulations analysées</span><b>26 440</b></div>
+          <div><span>Retard moyen de la gare la plus touchée</span><b>11,7 min</b></div>
+        </div>
+        <a class="lien" href="https://github.com/medreda091/PilotageTransport">Voir sur GitHub</a>
+      </article>
+      <article class="projet">
+        <p class="cat">Power BI · Service client</p>
+        <h3>SuiviServiceClientPowerBI</h3>
+        <p>Suivi des demandes clients, des délais de traitement et de la satisfaction, pour repérer les sujets qui reviennent et les équipes sous tension. Données de démonstration du projet.</p>
+        <div class="chiffres">
+          <div><span>Angle</span><b>Qualité de service</b></div>
+          <div><span>Outils</span><b>Power BI · DAX</b></div>
+        </div>
+        <a class="lien" href="https://github.com/medreda091/SuiviServiceClientPowerBI">Voir sur GitHub</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="num">04 — Compétences</p>
+    <h2>Ce que je sais faire</h2>
+    <div class="competences">
+      <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span>
+      <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PostgreSQL</span>
+      <span class="tag">Modélisation en étoile</span><span class="tag">Reporting retail</span>
+      <span class="tag doux">Java / Spring Boot</span><span class="tag doux">API REST</span>
+      <span class="tag doux">Git</span><span class="tag doux">Docker</span><span class="tag doux">Linux</span>
+      <span class="tag doux">RFID · IPOD · Process magasin</span>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" id="parcours">
+  <div class="wrap">
+    <p class="num">05 — Parcours</p>
+    <h2>Mon parcours</h2>
+    <div class="parcours">
+      <div class="etape"><div class="quand">2025 — aujourd’hui</div><div><h3>Zara — Employé polyvalent</h3><p>Stocks, RFID, IPOD, réassort et process marchandises au quotidien. C’est cette expérience terrain que je veux mettre au service des équipes data d’Inditex.</p></div></div>
+      <div class="etape"><div class="quand">2026 — 2027</div><div><h3>Master 1 Informatique — Lyon 1</h3><p>Université Claude Bernard Lyon 1, formation initiale.</p></div></div>
+      <div class="etape"><div class="quand">2023 — 2026</div><div><h3>Licence Informatique — Lyon 2</h3><p>Université Lumière Lyon 2.</p></div></div>
+      <div class="etape"><div class="quand">2024</div><div><h3>YOURDEV — Développeur logiciel</h3><p>Expérience de développement logiciel, du besoin métier à la livraison.</p></div></div>
+      <div class="etape"><div class="quand">2023</div><div><h3>Direction générale des impôts</h3><p>Première expérience en environnement informatique et données.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact reveal" id="contact">
+  <div class="wrap">
+    <p class="num">06 — Contact</p>
+    <h2>Parlons-en</h2>
+    <p class="texte">Je suis en poste chez Zara et disponible pour une mobilité interne vers un poste CDI Data Analyst / Power BI au sein d’Inditex. Le plus simple : un échange de quinze minutes.</p>
+    <div class="coord">
+      <a href="mailto:aitsmouguenreda@gmail.com"><div class="lab">Email</div><div class="val">aitsmouguenreda@gmail.com</div></a>
+      <a href="tel:+33753457220"><div class="lab">Téléphone</div><div class="val">+33 7 53 45 72 20</div></a>
+      <a href="https://www.linkedin.com/in/reda-ait-smouguen-4b7b79200"><div class="lab">LinkedIn</div><div class="val">Reda Ait Smouguen</div></a>
+      <a href="https://github.com/medreda091"><div class="lab">GitHub</div><div class="val">medreda091</div></a>
+    </div>
+    <div class="cta">
+      <a class="btn plein" href="CV-Reda-Ait-Smouguen-Data-Analyst-PowerBI.pdf" download>Télécharger mon CV</a>
+      <a class="btn" href="Portfolio-Reda-Ait-Smouguen-Data-PowerBI.pdf" download>Portfolio PDF</a>
+      <a class="btn" href="../">Portfolio complet</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Page personnelle de candidature interne de Reda Ait Smouguen. Les chiffres présentés viennent de ses projets personnels, sur données de démonstration ou simulées, signalées comme telles.<br>
+    <a href="../">Retour au portfolio principal</a>
+  </div>
+</footer>
+
+<script>
+var DONNEES = {
+  "Tout":        {service:99.30, perdues:202492, ruptures:211, demande:178996, lecture:"Lecture : sur l’ensemble du périmètre, 202 492 € de ventes sont perdues, dont 78 % concentrées chez un seul fournisseur. C’est exactement le type de signal qu’un pilotage stock doit faire remonter tôt."},
+  "Électroménager":{service:99.07, perdues:83079, ruptures:33, demande:22252, lecture:"Lecture : l’électroménager concentre la plus grosse perte en valeur, 83 079 €, à cause du prix unitaire élevé des produits."},
+  "Mobilier":    {service:98.66, perdues:39466, ruptures:30, demande:22856, lecture:"Lecture : le mobilier affiche un taux de service de 98,66 %, parmi les plus bas, avec 39 466 € de ventes perdues."},
+  "Cuisine":     {service:99.64, perdues:23340, ruptures:18, demande:45910, lecture:"Lecture : la cuisine tient un taux de service de 99,64 % malgré la plus forte demande en unités."},
+  "Rangement":   {service:99.42, perdues:10620, ruptures:15, demande:40529, lecture:"Lecture : le rangement est stable, 99,42 % de taux de service et peu de ruptures."},
+  "Décoration":  {service:99.74, perdues:2741, ruptures:11, demande:30426, lecture:"Lecture : la décoration est la catégorie la plus saine, 99,74 % de taux de service."},
+  "Jardin":      {service:98.53, perdues:43246, ruptures:104, demande:17023, lecture:"Lecture : le jardin cumule le plus de semaines en rupture, 104, et le taux de service le plus bas. Priorité de réassort."},
+  "DecoImport":  {service:98.03, perdues:159530, ruptures:104, demande:49016, lecture:"Lecture : DecoImport représente à lui seul 159 530 € de ventes perdues, soit 78 % du total. Le levier numéro un est chez ce fournisseur."},
+  "BoisEtForme": {service:99.48, perdues:13930, ruptures:33, demande:23390, lecture:"Lecture : BoisEtForme perd 13 930 €, loin derrière le premier fournisseur."},
+  "NordEquip":   {service:99.94, perdues:2563, ruptures:4, demande:21651, lecture:"Lecture : NordEquip est quasi irréprochable, 99,94 % de taux de service."},
+  "MaisonSource":{service:99.97, perdues:2475, ruptures:5, demande:15236, lecture:"Lecture : MaisonSource tient 99,97 % de taux de service."}
+};
+var zone = document.getElementById('filtres');
+function fmt(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f');}
+function pct(v){return v.toFixed(2).replace('.',',')+'\u202f%';}
+Object.keys(DONNEES).forEach(function(nom){
+  var b=document.createElement('button');
+  b.className='filtre'; b.type='button'; b.textContent=nom;
+  b.setAttribute('aria-pressed', nom==='Tout' ? 'true' : 'false');
+  b.addEventListener('click', function(){
+    zone.querySelectorAll('.filtre').forEach(function(x){x.setAttribute('aria-pressed','false');});
+    b.setAttribute('aria-pressed','true');
+    var d=DONNEES[nom];
+    document.getElementById('k-service').textContent=pct(d.service);
+    document.getElementById('k-perdues').textContent=fmt(d.perdues)+'\u202f€';
+    document.getElementById('k-ruptures').textContent=fmt(d.ruptures);
+    document.getElementById('k-demande').textContent=fmt(d.demande);
+    document.getElementById('jauge-val').textContent=pct(d.service);
+    document.getElementById('barre').style.width=d.service+'%';
+    document.getElementById('lecture').textContent=d.lecture;
+  });
+  zone.appendChild(b);
+});
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.08}):null;
+document.querySelectorAll('.reveal').forEach(function(el){ if(io){io.observe(el);}else{el.classList.add('visible');} });
+</script>
+</body>
+</html>
